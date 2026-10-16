@@ -1,16 +1,3 @@
-# =====================================================================
-#  Fundamentos de Python · Módulo 06 · Operadores de comparação
-#  Código completo da aula: True e False, == e !=, > < >= <=,
-#  comparação de textos, comparações encadeadas, projeto e exercício.
-#
-#  Como usar: rode o arquivo inteiro. Ele vai fazer perguntas no
-#  terminal nas partes 6 e 7. Os trechos que dão erro estão
-#  comentados: descomente um por vez para ver a mensagem.
-#
-#  Testado no Python 3.13.
-# =====================================================================
-
-
 # ---------------------------------------------------------------------
 # PARTE 1 · TODA COMPARAÇÃO RESPONDE True OU False
 # ---------------------------------------------------------------------
